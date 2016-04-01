@@ -1,4 +1,4 @@
-A formula is a pure JavaScript boolean expression which evaluates to true or false.
+. A formula is a pure JavaScript boolean expression which evaluates to true or false.
 If a field formula evaluates to true then the field is valid and if all the fields are valid and if the form formula is valid, then the form is submitted.
 If at least one field formula is evaluated to false, then an alert is shown and the form is not submitted.
 The alert message contains the labels of all the fields which evaluated to false.
