@@ -9,11 +9,10 @@ Let's imagine that when 'Simplified Interface' at ticket creation you would like
 The ticket creation form will be like following (note that 'Title' is under field validation):
 [[images/formvalidation-GLPI - Simplified interface - Ticket creation - Incident.png]]
 
-The ticket creation form when switch to 'Request'
-
+The ticket creation form when switched to 'Request'
 [[images/formvalidation-GLPI - Simplified interface - Ticket creation - Request.png]]
 
-As you can see, the mandatory sign has been shown as the ticket type switch to 'Request'
+As you can see, the mandatory sign has been shown as the ticket type has been switched to 'Request'
 
 Let's see the formula that permits this behavior:
 1. Go to GLPi menu 'Setup > Form Validations'
@@ -21,4 +20,12 @@ Let's see the formula that permits this behavior:
 1. open Form 'Simplified interface Creation' form ID 4.
 1. Look at the field list, and you should have the following screen:
 [[images/formvalidation-GLPI - Form Validation - Form - Ticket creation simplified - Fields.png]]
+
+Here the form is a little bit special, as it permits to edit several field lines at to save all of them at once.
+
+If you look at the the field 'Description' ID 10, you'll see the mandatory formula: `#11 == 2` which means `if field #11 (field 'Type') value is 2 (= 'Request') then shows the mandatory sign`.
+
+About 'Validation Formula' for this 'Description' field see [[Formulas]]
+
+
 
