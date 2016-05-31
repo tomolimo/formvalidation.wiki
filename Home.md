@@ -26,6 +26,6 @@ By default it adds several form validations:
 # Edit mode
 
 This mode provides a graphical interface to select the fields that need validation, and where to show the 'error sign' and where to show the 'mandatory sign'.
-Let's show the use of the 'Edit mode' by an example: [[Computer Validations]]
+Let's learn the use of the 'Edit mode' with a tutorial: [[Computer Validations]]
 
 
