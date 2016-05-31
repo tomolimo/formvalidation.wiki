@@ -44,7 +44,12 @@ Beware that this tutorial screen copies are from GLPi version 9.1, but for older
 
 ## To go further
 
-See:
+You may need to add validations for Computers also when editing an existing computer
+
+## See also
+
 [[Mandatory Formulas]]
+
 [[Formulas]]
+
 [[Helper Functions]]
