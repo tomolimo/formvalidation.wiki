@@ -16,8 +16,11 @@ Let's imagine that when 'Simplified Interface' at ticket creation you would like
 
 And this time concentrate on the field formula of the 'Description' field.
 [[images/formvalidation-GLPI - Form Validation - Form - Ticket creation simplified - Fields.png]]
-The formulas is a bit complex as it depends on the field #11 (the 'Type') and on the content of 'Description' itself:
+The formulas is a bit complex (but very easy to understand) as it depends on the field #11 (the 'Type') and on the content of 'Description' itself:
 
 `(#11 == 1) || (#11 == 2 && #.length > 10 && countWords(#) > 5 )`
+
+It means `'Description is valid if either 'Type' (#11) is 'Incident' (=1) or if 'Type' is 'Request' (=2) AND 'Description' length is more than 10 chars AND nb words in 'Description' is greater than 5`.
+
 
 
