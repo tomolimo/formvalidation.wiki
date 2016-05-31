@@ -13,14 +13,9 @@ By default it adds several form validations:
 1. For Tickets: [[Default Form Validation for Tickets]]
 
 
-# Two modes
-
-## Edit mode
+# Edit mode
 
 This mode provides a graphical interface to select the fields that need validation, and where to show the 'error sign' and where to show the 'mandatory sign'.
 Let's show the use of the 'Edit mode' by an example: [[Computer Validations]]
 
-## Normal use mode
-
-This mode is the normal GLPi running mode, during which the forms will be validated by the plugin (like defined in 'Edit mode').
 
