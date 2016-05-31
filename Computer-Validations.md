@@ -1,6 +1,6 @@
 # Computer Validations Tutorial
 
-This tutorial implies that the plugin is installed and enabled.
+This tutorial implies that the plugin is installed and enabled. See [Install and enable](https://github.com/tomolimo/formvalidation#installation)
 
 Beware that this tutorial screen copies are from GLPi version 9.1, but for older versions functionalities are identical.
 
