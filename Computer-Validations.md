@@ -4,6 +4,8 @@ This tutorial implies that the plugin is installed and enabled.
 
 Beware that this tutorial screen copies are from GLPi version 9.1, but for older versions functionalities are identical.
 
+## Edit
+
 1. Start your preferred browser
 1. Start a GLPi session with an account with 'config rights' (in order to be able to switch to 'Edit mode' and to edit Form Validation settings).
 1. Go to 'form Validation' configuration in menu: 'Setup > Form Validations'
@@ -32,4 +34,10 @@ Beware that this tutorial screen copies are from GLPi version 9.1, but for older
 [[images/formvalidation-GLPI - Computers-edit mode-6.png]]
 1. A second click on a field already under validation will de-activate the field and it will no longer be validated. The field is not deleted from DB, and you may re-activate it by going to the Field form settings, or like mentioned in next step.
 [[images/formvalidation-GLPI - Computers-edit mode-7.png]]
-1. you may add it again under validation by restarting to the select step.
+1. you may add it again under validation by restarting to the select step (step 10).
+
+## Test
+
+1. You may now test your configuration by switching back to 'Normal mode' ('Edit mode' set to No).
+1. And try to create a Computer with an empty name, and you should get the following message
+[[images/formvalidation-GLPI - Computers - run mode.png]]
