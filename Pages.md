@@ -7,3 +7,4 @@ A Page is defined by:
 1. Some free comments.
 1. A set of [[Forms]] that will defines all different forms for which validation is needed. Forms are automatically created by using the [[Edit mode]], but must be edited using the [[Forms]].
 
+[[images/formvalidation-GLPI - Form Validation - Page - Ticket Validations.png]]
