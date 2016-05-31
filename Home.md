@@ -2,8 +2,12 @@ Welcome to the Form Validation plugin wiki!
 
 # Purpose
 
+<<<<<<< HEAD
 To provide form validation in browsers in order to give users an immediate feedback on data input in the submitted form.
 This gives a better user experience and responsetime than giving back a form validation after having a complete submit of form to server.
+=======
+[[images/formvalidation - edit mode -GLPI - Settings-2.png]]
+>>>>>>> origin/master
 
 # Two modes:
 
