@@ -1,5 +1,3 @@
-# This wiki is under construction
-
 Welcome to the Form Validation plugin wiki!
 
 # Purpose
