@@ -27,4 +27,6 @@ By default it adds several form validations:
 1. For itself: :smile: 
 1. For Tickets: [[Default Form Validation for Tickets]]
 
+# TODO
 
+To be tested and adapted to FormCreator plugin (http://plugins.glpi-project.org/#/plugin/formcreator)
