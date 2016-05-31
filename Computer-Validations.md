@@ -41,3 +41,10 @@ Beware that this tutorial screen copies are from GLPi version 9.1, but for older
 1. You may now test your configuration by switching back to 'Normal mode' ('Edit mode' set to No).
 1. And try to create a Computer with an empty name, and you should get the following message
 [[images/formvalidation-GLPI - Computers - run mode.png]]
+
+## To go further
+
+See:
+[[Mandatory Formulas]]
+[[Formulas]]
+[[Helper Functions]]
