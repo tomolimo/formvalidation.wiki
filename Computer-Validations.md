@@ -1,6 +1,6 @@
 # Computer Validations Tutorial
 
-This tutorial implies that plugin is installed and enabled (see [[Installation]])
+This tutorial implies that plugin is installed and enabled.
 
 Beware that this tutorial screen copies are from GLPi version 9.1, but for older versions functionalities are identical.
 
