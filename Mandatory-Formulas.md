@@ -1,6 +1,6 @@
 Mandatory formulas are used to show or hide the mandatory sign for a field.
 
-Mandatory formulas are alike [[Formulas]] apart the fact that the `#` alone (= self) is not allowed.
+Mandatory formulas are alike [[Formulas]] apart the fact that the `#` alone (= self) is not allowed. In mandatory formulas a field can't be self-reference (`#`), it must reference other fields like `#xxx` where xxx represents the field index.
 
 # Example
 
