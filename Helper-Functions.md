@@ -1,6 +1,6 @@
 Some helper functions can be used in [[Formulas]] to ease field validations:
 
-1. `isValidDate(d)`: returns true if `d` is a valid date, false otherwise. To be used with datepicker fields for example. Beware that if d is empty it will return true: empty string must be tested by a `#!=''` for example.
+1. `isValidDate(d)`: returns true if `d` is a valid date, false otherwise. To be used with datepicker fields for example. Beware that if `d` is an empty string `''` it will return true: empty string must be tested by a `#!=''` for example.
 1. `isValidTime(s)`: returns true if `s` is a valid time, false otherwise.
 1. `countWords(s)`: returns the quantity of words in `s`. There is no condition on the size of each words.
 1. `isValidIPv4(s)`: returns true if `s`is a valid IP V4 address, false otherwise
