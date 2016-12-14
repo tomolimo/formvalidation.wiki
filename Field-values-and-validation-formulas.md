@@ -8,7 +8,7 @@ like textboxes, textareas, datepickers
 
 [[images/field_values_textarea.png]]
 
-[[images/field_values_tinymcek_text.png]]
+[[images/field_values_tinymce_text.png]]
 
 [[images/field_values_datepicker.png]]
 
