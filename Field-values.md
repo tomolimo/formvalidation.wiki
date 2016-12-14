@@ -7,7 +7,6 @@ like textboxes, textareas, datepickers
 [[images/field_values_texbox.png]]
 
 
-
 ### Dropdown lists
 
 
