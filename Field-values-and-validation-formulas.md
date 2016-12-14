@@ -10,7 +10,7 @@ like textboxes, textareas, datepickers
 
 [[images/field_values_tinymce_text.png]]
 
-[[images/field_values_datepicker.png]]
+[[images/field_values_datepickert.png]]
 
 will return a string that will be by default an empty string `''`
 
