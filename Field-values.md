@@ -4,9 +4,9 @@ Depending on field types, the values returned by the field identifiers `#` (or `
 
 like textboxes, textareas, datepickers
 
-[[images/field_values_texbox.png]]
+[[images/field_values_texboxe.png]]
 
-
+![](dsdsdsd)
 
 ### Dropdown lists
 
