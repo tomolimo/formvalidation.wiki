@@ -25,7 +25,7 @@ Beware that this tutorial screen copies are from GLPi version 9.1, but for older
 1. with a click on the field you want to be validated (here on the 'Name') you'll be able to select the 'error sign' (= HTML element that will show the error sign if field is not validated). A click on that error sign element will move you to the next step (the selection of the element that will show the mandatory sign). Please note that the mouse click is on the border of the error sign element and not in the middle.
 [[images/formvalidation-GLPI - Computers-edit mode - 3.png]]
 1. Select now the mandatory sign element (= HTML element that will show the mandatory sign)
-[[images/formvalidation-GLPI - Computers-edit mode-4.png]
+[[images/formvalidation-GLPI - Computers-edit mode-4.png]]
 1. Please note that at anytime you may go back to first step with a press on the ESCAPE key.
 1. After mandatory sign selection, automatically, information on the form and on the field are stored in DB. You may check this if you go to the Form Validation settings.
 [[images/formvalidation-GLPI - Computers-edit mode-5.png]]
