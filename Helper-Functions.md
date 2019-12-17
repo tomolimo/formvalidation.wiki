@@ -1,6 +1,6 @@
 Some helper functions can be used in [[Formulas]] to ease field validations:
 
-1. `isValidDate(d)`: returns true if `d` is a valid date, false otherwise. To be used with datepicker fields for example. Beware that if `d` is an empty string `''` it will return true: empty string must be tested by a `#!=''` for example.
+1. `isValidDate(d, t = false)`: `d` is a string which can be a date or a datetime. `t` is a boolean which if true will validate a datetime or false will validate a date only. The date format is retrieved from GLPI user profile. Returns true if `d` is a valid date, false otherwise. To be used with datepicker fields for example. Beware that if `d` is an empty string `''` it will return true: empty string must be tested by a `#!=''` for example.
 1. `isValidTime(s)`: returns true if `s` is a valid time, false otherwise.
 1. `isValidInteger(i)`: returns true if `i` is a valid integer, false otherwise. If value is an empty string then returns false.
 1. `countWords(s)`: returns the quantity of words in `s`. There is no condition on the size of each words.
