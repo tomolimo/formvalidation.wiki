@@ -8,6 +8,6 @@ They have been added via a namespace: `FVH`
 1. `FVH.isValidIPv4(s)`: returns true if `s`is a valid IP V4 address, false otherwise
 1. `FVH.isValidIPv6(s)`: returns true if `s`is a valid IP V6 address, false otherwise
 1. `FVH.isValidMacAddress(s)`: returns true if `s` is a valid MAC address, false otherwise
-1. `FVH.isValidEmail(s)`: returns true if `s` is a valid email address, false otherwise. Will use the `input type=email` if it exists (HTML5), otherwise will use a basic verification. Anyway, will verify that email address exists, the check is only about format.
+1. `FVH.isValidEmail(s)`: returns true if `s` is a valid email address, false otherwise. Will use the `input type=email` if it exists (HTML5), otherwise will use a basic verification. Anyway, will verify that email address is valid, the check is only about format.
 
 If you need more helper functions, please post an issue explaining your needs: https://github.com/tomolimo/formvalidation/issues
