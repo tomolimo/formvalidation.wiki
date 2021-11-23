@@ -1,4 +1,4 @@
-Some helper functions can be used in [[Formulas]] to ease field validations:
+Some helper functions can be used in [[Formulas]] to ease field validations:   
 They have been added via a namespace: `FVH`
 
 1. `FVH.isValidDate(d, t = false)`: `d` is a string which can be a date or a datetime. `t` is a boolean which if true will validate a datetime or false will validate a date only. The date format is retrieved from GLPI user profile. Returns true if `d` is a valid date, false otherwise. To be used with datepicker fields for example. Beware that if `d` is an empty string `''` it will return true: empty string must be tested by a `#!=''` for example.
