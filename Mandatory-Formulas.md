@@ -21,7 +21,7 @@ Let's see the formula that permits this behavior:
 1. Look at the field list, and you should have the following screen:
 [[images/formvalidation-GLPI - Form Validation - Form - Ticket creation simplified - Fields.png]]
 
-Here the form is a little bit special, as it permits to edit several field lines at to save all of them at once.
+Here the form is a little bit special, as it permits to edit several field lines at the same time and to save all of them at once.
 
 If you look at the the field 'Description' ID 10, you'll see the mandatory formula: `#11 == 2` which means `if field #11 (field 'Type') value is 2 (= 'Request') then shows the mandatory sign`.
 
