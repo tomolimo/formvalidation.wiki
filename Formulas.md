@@ -6,7 +6,7 @@ Or alert message contains a dedicated error message per field. This dedicated er
 1. In a formula, a field value is referred to by a `#` (to refer value of current field) or `#xxx` (to refer value of field with id is xxx). There is no need to add any attribute to the field reference to get its value. `#` will return the current value (or checked state when a checkbox is referred by the `#`) of the field. Ex: for a text field `#` will return the value (i.e. a string), for a checkbox it will return the checked attribute (i.e. true or false). More information about field values on [[Default Values|Default-field-values,-default-validation-formulas-and-type-of-returned-values]].
 1. An empty (=empty string `''`) formula will be auto-validated as `# > 0` if field is a dropdown or as `# != ''` for any other field type. More information about default evaluation on [[Default Formulas|Default-field-values,-default-validation-formulas-and-type-of-returned-values]].
 1. Some [[Helper Functions]] have been added to ease field validations. Regular expressions can also be used, for example: `/^\\d+\$/.test(#)` to validate that current field is a valid integer (note the `\\d` in order to escape the `\d`).
-1. Field formula example: `(#=='' && #57==0) || (#!='' && isValidDate(#) && #57==1 )` means current field is valid if (<i>value of current field is an empty string</i> AND <i>value of field 57 equals 0</i>) OR (<i>value of current field is not empty string</i> AND <i>value of current field is a valid date</i> AND <i>value of field 57 equals 1</i>). See [[Helper Functions]] to get explanations on isValidDate().
+1. Field formula example: `(#=='' && #57==0) || (#!='' && FVH.isValidDate(#) && #57==1 )` means current field is valid if (<i>value of current field is an empty string</i> AND <i>value of field 57 equals 0</i>) OR (<i>value of current field is not empty string</i> AND <i>value of current field is a valid date</i> AND <i>value of field 57 equals 1</i>). See [[Helper Functions]] to get explanations on FVH.isValidDate().
 
 # Example
 
@@ -16,9 +16,9 @@ Let's imagine that when 'Simplified Interface' at ticket creation you would like
 
 And this time concentrate on the field formula of the 'Description' field.
 [[images/formvalidation-GLPI - Form Validation - Form - Ticket creation simplified - Fields.png]]
-The formulas is a bit complex (but very easy to understand) as it depends on the field #11 (the 'Type') and on the content of 'Description' itself:
+The formulas can be a bit complex (but are very easy to understand) as it depends on the field #11 (the 'Type') and on the content of 'Description' itself:
 
-`(#11 == 1) || (#11 == 2 && #.length > 10 && countWords(#) > 5 )`
+`(#11 == 1) || (#11 == 2 && #.length > 10 && FVH.countWords(#) > 5 )`
 
 It means `'Description is valid if either 'Type' (#11) is 'Incident' (=1) or if 'Type' is 'Request' (=2) AND 'Description' length is more than 10 chars AND nb words in 'Description' is greater than 5`.
 
